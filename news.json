@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-03T20:49:55Z",
+  "updated": "2026-12-04T10:29:48Z",
   "items": [
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "Who is scared to bump into Jack Gunston raise your hand 🙋🏻",
+      "url": "https://www.youtube.com/shorts/usxGdgm-8ts",
+      "description": "",
+      "date": "2026-12-04T05:00:06Z",
+      "dateDisplay": "4 Dec 2026",
+      "image": "https://i2.ytimg.com/vi/usxGdgm-8ts/hqdefault.jpg",
+      "audio": null
+    },
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "It’s just rock paper scissors fam",
+      "url": "https://www.youtube.com/shorts/JH7VwlcciUQ",
+      "description": "",
+      "date": "2026-12-03T21:00:34Z",
+      "dateDisplay": "3 Dec 2026",
+      "image": "https://i3.ytimg.com/vi/JH7VwlcciUQ/hqdefault.jpg",
+      "audio": null
+    },
     {
       "type": "video",
       "source": "Hawthorn FC",
@@ -109,17 +131,6 @@
       "date": "2026-11-20T10:50:45Z",
       "dateDisplay": "20 Nov 2026",
       "image": "https://i2.ytimg.com/vi/QH-DIGDDOeo/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Welcome to Hawthorn - Benji Van Rooyen",
-      "url": "https://www.youtube.com/watch?v=799jeE9A4PM",
-      "description": "",
-      "date": "2026-11-20T10:23:43Z",
-      "dateDisplay": "20 Nov 2026",
-      "image": "https://i4.ytimg.com/vi/799jeE9A4PM/hqdefault.jpg",
       "audio": null
     }
   ]
