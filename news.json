@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:29:48Z",
+  "updated": "2026-12-05T02:44:44Z",
   "items": [
     {
       "type": "video",
@@ -109,28 +109,6 @@
       "date": "2026-11-23T19:44:04Z",
       "dateDisplay": "23 Nov 2026",
       "image": "https://i3.ytimg.com/vi/2P6Uv1TmS2U/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Welcome to Hawthorn - Keenan Boi",
-      "url": "https://www.youtube.com/watch?v=rBW1WoMUhLk",
-      "description": "",
-      "date": "2026-11-20T11:24:52Z",
-      "dateDisplay": "20 Nov 2026",
-      "image": "https://i3.ytimg.com/vi/rBW1WoMUhLk/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Cooper Hodge is Brown & Gold",
-      "url": "https://www.youtube.com/watch?v=QH-DIGDDOeo",
-      "description": "",
-      "date": "2026-11-20T10:50:45Z",
-      "dateDisplay": "20 Nov 2026",
-      "image": "https://i2.ytimg.com/vi/QH-DIGDDOeo/hqdefault.jpg",
       "audio": null
     }
   ]
