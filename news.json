@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-09T05:16:57Z",
+  "updated": "2026-12-10T09:10:13Z",
   "items": [
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "Put coach in coach 😤",
+      "url": "https://www.youtube.com/shorts/pxjaqN4fAn4",
+      "description": "",
+      "date": "2026-12-09T21:14:24Z",
+      "dateDisplay": "9 Dec 2026",
+      "image": "https://i1.ytimg.com/vi/pxjaqN4fAn4/hqdefault.jpg",
+      "audio": null
+    },
     {
       "type": "video",
       "source": "Hawthorn FC",
@@ -109,17 +120,6 @@
       "date": "2026-12-01T08:43:34Z",
       "dateDisplay": "1 Dec 2026",
       "image": "https://i2.ytimg.com/vi/Ijlg3jnQIww/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Confirming they did check straight after 😭",
-      "url": "https://www.youtube.com/shorts/Gksur9qxkGA",
-      "description": "",
-      "date": "2026-11-25T22:10:40Z",
-      "dateDisplay": "25 Nov 2026",
-      "image": "https://i4.ytimg.com/vi/Gksur9qxkGA/hqdefault.jpg",
       "audio": null
     }
   ]
