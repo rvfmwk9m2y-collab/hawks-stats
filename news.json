@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-14T09:18:20Z",
+  "updated": "2026-12-15T15:13:17Z",
   "items": [
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "Ollie made them all look like fools 😭",
+      "url": "https://www.youtube.com/shorts/EVOQHXWRHu8",
+      "description": "",
+      "date": "2026-12-15T07:40:31Z",
+      "dateDisplay": "15 Dec 2026",
+      "image": "https://i2.ytimg.com/vi/EVOQHXWRHu8/hqdefault.jpg",
+      "audio": null
+    },
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "Counting this as a pre training stretch",
+      "url": "https://www.youtube.com/shorts/cVgBaq6450Q",
+      "description": "",
+      "date": "2026-12-14T22:18:21Z",
+      "dateDisplay": "14 Dec 2026",
+      "image": "https://i4.ytimg.com/vi/cVgBaq6450Q/hqdefault.jpg",
+      "audio": null
+    },
     {
       "type": "video",
       "source": "Hawthorn FC",
@@ -131,17 +153,6 @@
       "date": "2026-12-02T22:22:18Z",
       "dateDisplay": "2 Dec 2026",
       "image": "https://i2.ytimg.com/vi/-Qu4HPSvqrQ/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Behind the Scenes at the 2km Time Trial",
-      "url": "https://www.youtube.com/watch?v=Ijlg3jnQIww",
-      "description": "",
-      "date": "2026-12-01T08:43:34Z",
-      "dateDisplay": "1 Dec 2026",
-      "image": "https://i2.ytimg.com/vi/Ijlg3jnQIww/hqdefault.jpg",
       "audio": null
     }
   ]
