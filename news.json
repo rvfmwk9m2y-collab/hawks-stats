@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-17T01:40:55Z",
+  "updated": "2026-12-18T00:08:02Z",
   "items": [
+    {
+      "type": "video",
+      "source": "Hawthorn FC",
+      "title": "Wizard Watson Ranks Harry Potter Characters (Never Seen Them)",
+      "url": "https://www.youtube.com/watch?v=sR-9RExtruU",
+      "description": "",
+      "date": "2026-12-17T06:07:52Z",
+      "dateDisplay": "17 Dec 2026",
+      "image": "https://i4.ytimg.com/vi/sR-9RExtruU/hqdefault.jpg",
+      "audio": null
+    },
     {
       "type": "video",
       "source": "Hawthorn FC",
@@ -131,17 +142,6 @@
       "date": "2026-12-04T05:00:06Z",
       "dateDisplay": "4 Dec 2026",
       "image": "https://i2.ytimg.com/vi/usxGdgm-8ts/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "It’s just rock paper scissors fam",
-      "url": "https://www.youtube.com/shorts/JH7VwlcciUQ",
-      "description": "",
-      "date": "2026-12-03T21:00:34Z",
-      "dateDisplay": "3 Dec 2026",
-      "image": "https://i3.ytimg.com/vi/JH7VwlcciUQ/hqdefault.jpg",
       "audio": null
     }
   ]
