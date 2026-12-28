@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:18:33Z",
+  "updated": "2026-12-28T00:31:25Z",
   "items": [
     {
       "type": "video",
@@ -54,17 +54,6 @@
       "date": "2026-12-14T22:18:21Z",
       "dateDisplay": "14 Dec 2026",
       "image": "https://i4.ytimg.com/vi/cVgBaq6450Q/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "He’s okay",
-      "url": "https://www.youtube.com/shorts/GNkDM-272WA",
-      "description": "",
-      "date": "2026-12-13T22:13:53Z",
-      "dateDisplay": "13 Dec 2026",
-      "image": "https://i4.ytimg.com/vi/GNkDM-272WA/hqdefault.jpg",
       "audio": null
     }
   ]
