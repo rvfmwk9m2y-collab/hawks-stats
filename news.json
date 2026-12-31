@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T01:45:15Z",
+  "updated": "2026-12-31T01:28:32Z",
   "items": [
+    {
+      "type": "podcast",
+      "source": "AFL Daily",
+      "title": "Paying tribute to a beloved Hawk taken too soon",
+      "url": "https://traffic.omny.fm/d/clips/8ae80818-a88e-475b-9776-ad05005c36ff/8c30cfe4-8785-4fb1-8b38-ad570072390d/c302fc52-fabe-4699-a7c6-b5300058d0de/audio.mp3?utm_source=Podcast&amp;in_playlist=487a8045-ed6a-43af-816d-ad5700723925",
+      "description": "Warning: Aboriginal and Torres Strait Islander people are advised that the following contains the name and photo of a deceased person. Nat Edwards and Josh Gabelich pay tribute to All-Australian Hawthorn defender Jarman Impey after his death in a boating accident See omnystudio.c…",
+      "date": "2026-12-30T07:00:00Z",
+      "dateDisplay": "30 Dec 2026",
+      "image": null,
+      "audio": "https://traffic.omny.fm/d/clips/8ae80818-a88e-475b-9776-ad05005c36ff/8c30cfe4-8785-4fb1-8b38-ad570072390d/c302fc52-fabe-4699-a7c6-b5300058d0de/audio.mp3?utm_source=Podcast&amp;in_playlist=487a8045-ed6a-43af-816d-ad5700723925"
+    },
     {
       "type": "video",
       "source": "Hawthorn FC",
@@ -21,17 +32,6 @@
       "date": "2026-12-17T06:07:52Z",
       "dateDisplay": "17 Dec 2026",
       "image": "https://i4.ytimg.com/vi/sR-9RExtruU/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Why are some of these so random 😭",
-      "url": "https://www.youtube.com/shorts/oPhufyuYQDM",
-      "description": "",
-      "date": "2026-12-16T21:22:56Z",
-      "dateDisplay": "16 Dec 2026",
-      "image": "https://i4.ytimg.com/vi/oPhufyuYQDM/hqdefault.jpg",
       "audio": null
     }
   ]
