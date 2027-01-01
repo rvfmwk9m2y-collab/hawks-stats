@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:28:32Z",
+  "updated": "2027-01-01T01:46:23Z",
   "items": [
     {
       "type": "podcast",
@@ -21,17 +21,6 @@
       "date": "2026-12-24T22:50:48Z",
       "dateDisplay": "24 Dec 2026",
       "image": "https://i2.ytimg.com/vi/MfQkqWQzxt0/hqdefault.jpg",
-      "audio": null
-    },
-    {
-      "type": "video",
-      "source": "Hawthorn FC",
-      "title": "Wizard Watson Ranks Harry Potter Characters (Never Seen Them)",
-      "url": "https://www.youtube.com/watch?v=sR-9RExtruU",
-      "description": "",
-      "date": "2026-12-17T06:07:52Z",
-      "dateDisplay": "17 Dec 2026",
-      "image": "https://i4.ytimg.com/vi/sR-9RExtruU/hqdefault.jpg",
       "audio": null
     }
   ]
